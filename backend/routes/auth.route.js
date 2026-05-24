@@ -13,6 +13,8 @@ router.get("/users",protect,admin, getUser)
 
 router.post("/logout", logout)
 
+//verify
+
 
 
 export default router

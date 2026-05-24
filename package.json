@@ -1,0 +1,28 @@
+{
+  "name": "shopnest",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "install": "cd backend && npm install && cd ../frontend/frontend && npm install",
+    "dev:server":"cd backend && npm run dev",
+    "dev:client":"cd frontend/frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build":"cd frontend/frontend && npm run build "
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vikaskumar-2003/Shop-Nest.git"
+  },
+  "author": "",
+  "type": "module",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vikaskumar-2003/Shop-Nest/issues"
+  },
+  "homepage": "https://github.com/vikaskumar-2003/Shop-Nest#readme",
+  "description": "",
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
